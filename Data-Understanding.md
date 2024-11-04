@@ -13,7 +13,7 @@ This table describes the attributes related to customer information.
 | Column Name                           | Description                                                | Type    |
 |---------------------------------------|------------------------------------------------------------|---------|
 | `CustomerID`                          | Unique customer ID                                        | int64   |
-| `Churn`                               | Churn Flag                                               | int64   |
+| `Churn`                               | Churn Flag  (binary)                                      | int64   |
 | `Tenure`                              | Tenure of customer in organization                        | float64 |
 | `HourSpendOnApp`                     | Number of hours spent on mobile application or website    | float64 |
 | `NumberOfDeviceRegistered`           | Total number of devices registered for the customer       | int64   |
@@ -28,6 +28,17 @@ This table describes the attributes related to customer information.
 # Initial data exploration finds
 
 ## Customer Dataset
+- Unbalanced Churn Values: Churn values are imbalanced, which may require resampling techniques.
+- Handling Missing Values: Skewed distribution of features with missing values and possible gaps in data collection for new customers might make it better to replace these missing values with 0.
 
 
 # Data Quality assessment
+
+## Customer Data
+- Missing Values: 
+  - Tenure: 0.05% missing
+  - HourSpendOnApp: 0.05% missing
+  - CouponUsed: 0.05% missing 
+
+- Duplicates: 0 duplicate records found
+
