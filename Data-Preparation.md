@@ -57,3 +57,6 @@ The dataset consists of multiple tables, each designed to represent different as
      - `CouponUsed` (float64): Total number of coupons used in the last month.
      - `CashbackAmount` (float64): Average cashback in the last month.
    - **Row Count**: 100,000 rows
+
+
+## Data Relationships
