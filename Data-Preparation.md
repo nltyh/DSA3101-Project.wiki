@@ -1,7 +1,59 @@
 # Data Cleaning processes
 
+The data cleaning process is crucial for ensuring our dataset's accuracy and reliability. Below are the key steps we followed in this project:
+
+### 1. Data Assessment
+- **Actions**: Analyzed the structure and types of data, looking for missing values, duplicates, and inconsistencies.
+
+### 2. Handling Missing Values
+- **Actions**:
+  - Identified columns with missing values.
+  - Customer Data: Chose to **impute missing values** with `0` to ensure consistency, especially for features where a lack of data might indicate no applicable information (e.g., new customers).
+
+### 3. Removing Duplicates
+- **Actions**: Remove duplicate entries to avoid skewed analysis.
+
+### 4. Fixing Data Types
+- **Actions**:
+  - Customer Data: Change the data type of `CouponUsed` from `float64` to `int64` to ensure it only accepts whole numbers.
+  - Converted date columns to `datetime` format.
+
+**(can remove if no one has it)**
+### 5. Correcting Inconsistencies
+- **Objective**: Standardize the data for accuracy.
+- **Actions**:
+  - (add in if there is)
+
+### 6. Validation
+- **Objective**: Confirm the accuracy of the cleaned dataset.
+- **Actions**:
+  - Validated the dataset to ensure that no new errors were introduced during the cleaning process.
+  - Conducted initial analyses to confirm that the data behaved as expected.
+
 # Feature engineering techniques
+
+
 
 # SQLqueries used for data transformation (with explanations)
 
 # Final dataset structure
+
+The dataset consists of multiple tables, each designed to represent different aspects of customer behavior and demographic information. The tables are linked by a unique identifier, `CustomerID`, to allow for efficient data merging and analysis.
+
+## Key Tables
+
+1. **Customer Dataset**
+   - **Description**: Contains information about customers.
+   - **Key Column**: `CustomerID`
+   - **Columns**:
+     - `CustomerID` (int64): Unique identifier for each customer.
+     - `Age` (int64): Age of the customer.
+     - `Gender` (object): Gender of the customer.
+     - `Churn` (int64): Churn Flag (binary)
+     - `Tenure` (float64): Tenure of customer in organization.
+     - `NumberOfDeviceRegistered` (int64): Total devices registered by the customer.
+     - `HourSpendOnApp` (float64): Average hours spent on the app weekly.
+     - `SatisfactionScore` (int64): Satisfaction score of customer on service.
+     - `CouponUsed` (float64): Total number of coupons used in the last month.
+     - `CashbackAmount` (float64): Average cashback in the last month.
+   - **Row Count**: 100,000 rows
