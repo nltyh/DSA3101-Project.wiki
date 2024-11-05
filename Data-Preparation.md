@@ -8,7 +8,7 @@ The data cleaning process is crucial for ensuring our dataset's accuracy and rel
 ### 2. Handling Missing Values
 - **Actions**:
   - Identified columns with missing values.
-  - Customer Metrics: Chose to **impute missing values** with `0` to ensure consistency, especially for features where a lack of data might indicate no applicable information (e.g., new customers).
+  - Customer Metrics: Chose to impute missing values with 0 to ensure consistency, especially for features where a lack of data might indicate no applicable information (e.g., new customers).
 
 ### 3. Removing Duplicates
 - **Actions**: Remove duplicate entries to avoid skewed analysis.
