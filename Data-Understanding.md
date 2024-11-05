@@ -1,6 +1,6 @@
 # Data Sources and collection methods
-* [GitHub - Leangonplu/Ecommerce_Customer_Churn_Analysis_and_Prediction: Ecommerce Customer Churn Analysis and Prediction](https://github.com/Leangonplu/Ecommerce_Customer_Churn_Analysis_and_Prediction)
-* [🛒 E-commerce Customer Data For Behavior Analysis | Kaggle](https://www.kaggle.com/datasets/shriyashjagtap/e-commerce-customer-for-behavior-analysis)
+* Customer Profile: [Customer Profile: GitHub - Leangonplu/Ecommerce_Customer_Churn_Analysis_and_Prediction: Ecommerce Customer Churn Analysis and Prediction](https://github.com/Leangonplu/Ecommerce_Customer_Churn_Analysis_and_Prediction)
+* Customer Metrics: [Customer Metrics: 🛒 E-commerce Customer Data For Behavior Analysis | Kaggle](https://www.kaggle.com/datasets/shriyashjagtap/e-commerce-customer-for-behavior-analysis)
 * [E-commerce multichannel direct messaging 2021-2023 (kaggle.com)](https://www.kaggle.com/datasets/mkechinov/direct-messaging/data)
 * Amazon Sales Dataset. (2023, January 17). Kaggle. https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset
 * Amazon Products Sales Dataset 2023. (2023, March 26). Kaggle. https://www.kaggle.com/datasets/lokeshparab/amazon-products-dataset?select=Clothing.csv
@@ -8,11 +8,11 @@
 
 # Data Dictionary
 
-## Customer Data
+## Customer Profile Table
 
-This table describes the attributes related to customer information.
 
 ## Customer Metrics Table
+This table contains key metrics related to customer behavior and engagement, including demographic information, churn status, order history, and feedback indicators.
 
 | Column Name                      | Description                                           | Type    |
 |----------------------------------|-------------------------------------------------------|---------|
@@ -40,14 +40,16 @@ This table describes the attributes related to customer information.
 
 # Initial data exploration finds
 
-## Customer Dataset
-- Unbalanced Churn Values: Churn values are imbalanced, which may require resampling techniques.
-- Handling Missing Values: Skewed distribution of features with missing values and possible gaps in data collection for new customers might make it better to replace these missing values with 0.
+## Customer Metrics
+- Correlation with churn only significantly high for some columns
+- Some columns could be found in other tables, and should be removed to prevent data inconsistencies
+- Churn values are imbalanced, which may require resampling techniques.
+- Features with missing values had a skewed distribution and with possible gaps in data collection for new customers, it might be better to replace missing values with 0.
 
 
 # Data Quality assessment
 
-## Customer Data
+## Customer Metrics
 - Missing Values: 
   - Tenure: 0.05% missing
   - HourSpendOnApp: 0.05% missing
