@@ -8,23 +8,29 @@ The data cleaning process is crucial for ensuring our dataset's accuracy and rel
 ### 2. Handling Missing Values
 - **Actions**:
   - Identified columns with missing values.
-  - Customer Data: Chose to **impute missing values** with `0` to ensure consistency, especially for features where a lack of data might indicate no applicable information (e.g., new customers).
+  - Customer Metrics: Chose to **impute missing values** with `0` to ensure consistency, especially for features where a lack of data might indicate no applicable information (e.g., new customers).
 
 ### 3. Removing Duplicates
 - **Actions**: Remove duplicate entries to avoid skewed analysis.
 
 ### 4. Fixing Data Types
 - **Actions**:
-  - Customer Data: Change the data type of `CouponUsed` from `float64` to `int64` to ensure it only accepts whole numbers.
+  - Customer Metrics: Change the data type of `CouponUsed` from `float64` to `int64` to ensure it only accepts whole numbers.
   - Converted date columns to `datetime` format.
 
+### 5. Remove redundant columns
+- **Actions**:
+  - Customer Profile & Customer Metrics: Remove columns with information already found in other datasets to prevent data inconsistencies (e.g. `OrderCount` and `Product Price`)
+  - Customer Metrics: Dropped columns lacking sufficient information (`CityTier` etc.) or having extremely low correlation with churn to streamline the dataset and focus on the most impactful features for our analysis. 
+
+
 **(can remove if no one has it)**
-### 5. Correcting Inconsistencies
+### 6. Correcting Inconsistencies
 - **Objective**: Standardize the data for accuracy.
 - **Actions**:
   - (add in if there is)
 
-### 6. Validation
+### 7. Validation
 - **Objective**: Confirm the accuracy of the cleaned dataset.
 - **Actions**:
   - Validated the dataset to ensure that no new errors were introduced during the cleaning process.
@@ -32,7 +38,10 @@ The data cleaning process is crucial for ensuring our dataset's accuracy and rel
 
 # Feature engineering techniques
 
-
+# Data Augmentation
+## Customer Dataset
+- CTGAN from SDV package was chosen as the technique for generating synthetic data for Customer Metric Dataset since it is believed that relationships between its features is complicated
+- Merged synthetic generated Customer Profile & Customer Metric Dataset to get a comprehensive Customer dataset.
 
 # SQLqueries used for data transformation (with explanations)
 
