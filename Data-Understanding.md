@@ -2,9 +2,7 @@
 * [GitHub - Leangonplu/Ecommerce_Customer_Churn_Analysis_and_Prediction: Ecommerce Customer Churn Analysis and Prediction](https://github.com/Leangonplu/Ecommerce_Customer_Churn_Analysis_and_Prediction)
 * [🛒 E-commerce Customer Data For Behavior Analysis | Kaggle](https://www.kaggle.com/datasets/shriyashjagtap/e-commerce-customer-for-behavior-analysis)
 * [E-commerce multichannel direct messaging 2021-2023 (kaggle.com)](https://www.kaggle.com/datasets/mkechinov/direct-messaging/data)
-* [Amazon Sales Dataset, 2023 | Kaggle]
-(https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset/data)
-
+* Amazon Sales Dataset. (2023, January 17). Kaggle. https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset
 
 
 # Data Dictionary
