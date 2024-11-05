@@ -36,14 +36,20 @@ The data cleaning process is crucial for ensuring our dataset's accuracy and rel
   - Validated the dataset to ensure that no new errors were introduced during the cleaning process.
   - Conducted initial analyses to confirm that the data behaved as expected.
 
+
 # Feature engineering techniques
 
+
 # Data Augmentation
+To ensure consistency across our entire database, which comprises datasets sourced from various origins, we decided to generate synthetic data to standardize key attributes, like the number of customers. This standardization process aims to align the datasets and facilitate comprehensive analysis. Additionally, we hope to prevent the issue of small dataset sizes and ensure that our analyses are robust and reliable.
+
 ## Customer Dataset
 - CTGAN from SDV package was chosen as the technique for generating synthetic data for Customer Metric Dataset since it is believed that relationships between its features is complicated
 - Merged synthetic generated Customer Profile & Customer Metric Dataset to get a comprehensive Customer dataset.
 
+
 # SQLqueries used for data transformation (with explanations)
+
 
 # Final dataset structure
 
