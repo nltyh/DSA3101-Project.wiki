@@ -3,6 +3,7 @@
 * [🛒 E-commerce Customer Data For Behavior Analysis | Kaggle](https://www.kaggle.com/datasets/shriyashjagtap/e-commerce-customer-for-behavior-analysis)
 * [E-commerce multichannel direct messaging 2021-2023 (kaggle.com)](https://www.kaggle.com/datasets/mkechinov/direct-messaging/data)
 * Amazon Sales Dataset. (2023, January 17). Kaggle. https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset
+* Amazon Products Sales Dataset 2023. (2023, March 26). Kaggle. https://www.kaggle.com/datasets/lokeshparab/amazon-products-dataset?select=Clothing.csv
 
 
 # Data Dictionary
