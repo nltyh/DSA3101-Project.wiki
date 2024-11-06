@@ -5,14 +5,17 @@ The goal is to develop a comprehensive analysis framework that can help e-commer
 
 
 # Team members and their roles
+Subgroup A
 - Yap Yi Pin
 - Celeste Neo Leng San
 - Choah Yi Lin
+Subgroup B
 - Noel Teo
-- Joshua Ng
 - Kwok Zhi Wei
 - Chua Kah Suan
+Bonus Questions
 - Chua Yong Yaw Louis
+- Joshua Ng
 
 
 # Quick links to key sections
