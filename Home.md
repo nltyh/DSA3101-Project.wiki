@@ -3,7 +3,6 @@ E-commerce platforms face numerous challenges in optimizing their operations, un
 
 The goal is to develop a comprehensive analysis framework that can help e-commerce businesses make data-driven decisions to improve their performance, enhance customer satisfaction, and increase revenue.
 
-[[images/trial.jpg]]
 
 # Team members and their roles
 - Yap Yi Pin
