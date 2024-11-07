@@ -9,10 +9,12 @@ Subgroup A
 - Yap Yi Pin
 - Celeste Neo Leng San
 - Choah Yi Lin
+
 Subgroup B
 - Noel Teo
 - Kwok Zhi Wei
 - Chua Kah Suan
+
 Bonus Questions
 - Chua Yong Yaw Louis
 - Joshua Ng
