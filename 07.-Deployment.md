@@ -1,0 +1,7 @@
+# API Documentation
+ - Endpoints
+ - Request/response formats
+ - Usage examples
+
+# Instructions for running the Docker container
+# Monitoring and maintenance considerations
