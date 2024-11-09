@@ -22,4 +22,5 @@ Bonus Questions
 
 # Quick links to key sections
 The relevant file for subgroup A are in: [Customer Behaviour](https://github.com/nltyh/DSA3101-Project/tree/main/Customer%20Behaviour)
+
 The relevant file for subgroup B are in: [Inventory Management](https://github.com/nltyh/DSA3101-Project/tree/main/Inventory%20Management)
