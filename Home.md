@@ -11,7 +11,7 @@ Subgroup A
 - Choah Yi Lin
 
 Subgroup B
-- Noel Teo
+- Noel Teo Yu Hong
 - Kwok Zhi Wei
 - Chua Kah Suan
 
