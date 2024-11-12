@@ -24,3 +24,5 @@ Bonus Questions
 The relevant file for subgroup A are in: [Customer Behaviour](https://github.com/nltyh/DSA3101-Project/tree/main/Customer%20Behaviour)
 
 The relevant file for subgroup B are in: [Inventory Management](https://github.com/nltyh/DSA3101-Project/tree/main/Inventory%20Management)
+
+The dataset is stored in [Google Drive](https://drive.google.com/drive/folders/1igGMQtvABwTTXSNhLms0-kXMyxueW5c0?usp=sharing)
