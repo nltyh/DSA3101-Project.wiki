@@ -1,7 +1,7 @@
 # Project overview and objectives
 E-commerce platforms face numerous challenges in optimizing their operations, understanding customer behavior, and maximizing profitability. This project aims to leverage data analysis techniques to gain insights into various aspects of an e-commerce business, including sales trends, customer segmentation, inventory management, and pricing strategies.
 
-The goal is to develop a comprehensive analysis framework that can help e-commerce businesses make data-driven decisions to improve their performance, enhance customer satisfaction, and increase revenue.
+The goal is to develop a comprehensive analysis framework that can help e-commerce businesses make data-driven decisions to improve their performance, enhance customer satisfaction, and increase revenue. As an extension beyond our project, we attempted two bonus questions that analyze customer review sentiments by using various models and extract common insights.
 
 
 # Team members and their roles
