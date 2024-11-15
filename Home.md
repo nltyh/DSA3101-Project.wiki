@@ -26,4 +26,6 @@ The relevant file for subgroup A are in: [Customer Behaviour](https://github.com
 
 The relevant file for subgroup B are in: [Inventory Management](https://github.com/nltyh/DSA3101-Project/tree/5cbf14f60fde0c915ade50cbe592674c0593f41f/inventory_management)
 
+The relevant file for bonus opportunities are in: [Customer Review Analysis](https://github.com/nltyh/DSA3101-Project/tree/3a3762e9a3992ba798dc3a3bba5212237f72913c/Customer_Review_Analysis)
+
 The dataset is stored in [Google Drive](https://drive.google.com/drive/folders/1igGMQtvABwTTXSNhLms0-kXMyxueW5c0?usp=sharing)
